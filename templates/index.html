@@ -1,21 +1,37 @@
-<h1>Car Price Prediction 🚗</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Price Prediction</title>
+</head>
 
-<form action="/predict" method="POST">
+<body style="text-align:center; background-color:lightblue;">
 
-    <input type="text" name="year" placeholder="Year"><br>
-    <input type="text" name="km" placeholder="Kilometers"><br>
+    <h1>🚗 Car Price Prediction</h1>
 
-    <!-- One Hot Encoding Inputs -->
-    <input type="text" name="color_Blue" placeholder="color_Blue (0/1)"><br>
-    <input type="text" name="color_Burgundy" placeholder="color_Burgundy (0/1)"><br>
-    <input type="text" name="color_Gray" placeholder="color_Gray (0/1)"><br>
-    <input type="text" name="color_Navy Blue" placeholder="color_Navy Blue (0/1)"><br>
-    <input type="text" name="color_Red" placeholder="color_Red (0/1)"><br>
-    <input type="text" name="color_Silver Gray" placeholder="color_Silver Gray (0/1)"><br>
-    <input type="text" name="color_Smoke Gray" placeholder="color_Smoke Gray (0/1)"><br>
-    <input type="text" name="color_White" placeholder="color_White (0/1)"><br>
+    <form action="/predict" method="POST">
 
-    <button type="submit">Predict</button>
-</form>
+        <input type="text" name="year" placeholder="Enter Year"><br><br>
+        <input type="text" name="km" placeholder="Enter Kilometers"><br><br>
 
-<h3>{{ prediction_text }}</h3>
+        <label><b>Select Color:</b></label><br><br>
+        <select name="color">
+            <option value="White">White</option>
+            <option value="Black">Black</option>
+            <option value="Blue">Blue</option>
+            <option value="Silver Gray">Silver Gray</option>
+            <option value="Burgundy">Burgundy</option>
+            <option value="Smoke Gray">Smoke Gray</option>
+            <option value="Gray">Gray</option>
+            <option value="Navy Blue">Navy Blue</option>
+            <option value="Red">Red</option>
+        </select><br><br>
+
+        <button type="submit">Predict Price</button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
