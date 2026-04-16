@@ -1,0 +1,21 @@
+<h1>Car Price Prediction 🚗</h1>
+
+<form action="/predict" method="POST">
+
+    <input type="text" name="year" placeholder="Year"><br>
+    <input type="text" name="km" placeholder="Kilometers"><br>
+
+    <!-- One Hot Encoding Inputs -->
+    <input type="text" name="color_Blue" placeholder="color_Blue (0/1)"><br>
+    <input type="text" name="color_Burgundy" placeholder="color_Burgundy (0/1)"><br>
+    <input type="text" name="color_Gray" placeholder="color_Gray (0/1)"><br>
+    <input type="text" name="color_Navy Blue" placeholder="color_Navy Blue (0/1)"><br>
+    <input type="text" name="color_Red" placeholder="color_Red (0/1)"><br>
+    <input type="text" name="color_Silver Gray" placeholder="color_Silver Gray (0/1)"><br>
+    <input type="text" name="color_Smoke Gray" placeholder="color_Smoke Gray (0/1)"><br>
+    <input type="text" name="color_White" placeholder="color_White (0/1)"><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+<h3>{{ prediction_text }}</h3>
